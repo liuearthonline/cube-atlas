@@ -1,0 +1,1 @@
+export default class Engine { static initSolver():void;static fromString(s:string):Engine; solve(depth?:number):string; }
